@@ -1,0 +1,859 @@
+ID_Pasien,Usia,Kelompok_Usia,Jumlah_Pasangan_Seksual,Usia_Pertama_Berhubungan,Jumlah_Kehamilan,Status_Merokok,Lama_Merokok_Tahun,Status_KB_Hormonal,Lama_KB_Hormonal_Tahun,Kategori_KB_Hormonal,Status_IUD,Lama_IUD_Tahun,Riwayat_STDs,STDs_Condylomatosis,STDs_HIV,Riwayat_Dx_Cancer,Riwayat_Dx_CIN,Riwayat_Dx_Umum,Hinselmann_Angka,Tes_Hinselmann,Schiller_Angka,Tes_Schiller,Citology_Angka,Tes_Citology,Biopsy_Angka,Hasil_Biopsy,Total_Tes_Positif
+1,18,<=20 Tahun,4.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+2,15,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+3,34,31-40 Tahun,1.0,,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+4,52,>50 Tahun,5.0,16.0,4.0,Ya,37.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+5,46,41-50 Tahun,3.0,21.0,4.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+6,42,41-50 Tahun,3.0,23.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+7,51,>50 Tahun,3.0,17.0,6.0,Ya,34.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,7.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+8,26,21-30 Tahun,1.0,26.0,3.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Ya,7.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+9,45,41-50 Tahun,1.0,20.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+10,44,41-50 Tahun,3.0,15.0,,Ya,1.27,Tidak,0.0,Tidak Pakai (0 Thn),Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+11,44,41-50 Tahun,3.0,26.0,4.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+12,27,21-30 Tahun,1.0,17.0,3.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+13,45,41-50 Tahun,4.0,14.0,6.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+14,44,41-50 Tahun,2.0,25.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+15,43,41-50 Tahun,2.0,18.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+16,40,31-40 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+17,41,41-50 Tahun,4.0,21.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+18,43,41-50 Tahun,3.0,15.0,8.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+19,42,41-50 Tahun,2.0,20.0,,Tidak,0.0,Ya,7.0,> 5 Tahun,Ya,6.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+20,40,31-40 Tahun,2.0,27.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+21,43,41-50 Tahun,2.0,18.0,4.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+22,41,41-50 Tahun,3.0,17.0,4.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+23,40,31-40 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+24,40,31-40 Tahun,1.0,20.0,2.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+25,40,31-40 Tahun,3.0,15.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+26,44,41-50 Tahun,3.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+27,39,31-40 Tahun,5.0,23.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+28,39,31-40 Tahun,2.0,17.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+29,37,31-40 Tahun,3.0,24.0,1.0,Ya,3.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+30,37,31-40 Tahun,6.0,26.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+31,41,41-50 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,22.0,> 5 Tahun,Ya,0.58,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+32,40,31-40 Tahun,2.0,21.0,2.0,Tidak,0.0,Ya,19.0,> 5 Tahun,Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+33,37,31-40 Tahun,3.0,17.0,5.0,Ya,1.27,Ya,10.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+34,37,31-40 Tahun,3.0,15.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+35,38,31-40 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Ya,19.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+36,37,31-40 Tahun,3.0,17.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,0.5,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+37,39,31-40 Tahun,2.0,17.0,4.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+38,37,31-40 Tahun,,18.0,1.0,Tidak,0.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+39,39,31-40 Tahun,1.0,24.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+40,36,31-40 Tahun,2.0,20.0,3.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+41,37,31-40 Tahun,,17.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+42,37,31-40 Tahun,2.0,18.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak Diketahui,,Ya,Tidak,Ya,Tidak,Ya,Ya,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+43,36,31-40 Tahun,3.0,18.0,3.0,Ya,1.27,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+44,36,31-40 Tahun,3.0,17.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+45,37,31-40 Tahun,3.0,19.0,3.0,Ya,12.0,Ya,13.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+46,36,31-40 Tahun,1.0,17.0,4.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+47,36,31-40 Tahun,2.0,18.0,3.0,Tidak Diketahui,,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+48,40,31-40 Tahun,2.0,20.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+49,41,41-50 Tahun,2.0,17.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,17.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+50,37,31-40 Tahun,3.0,18.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+51,36,31-40 Tahun,3.0,15.0,4.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+52,36,31-40 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+53,36,31-40 Tahun,5.0,17.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+54,35,31-40 Tahun,3.0,18.0,4.0,Ya,18.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+55,36,31-40 Tahun,1.0,16.0,3.0,Tidak,0.0,Ya,11.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+56,41,41-50 Tahun,4.0,16.0,5.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+57,35,31-40 Tahun,5.0,15.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+58,33,31-40 Tahun,3.0,21.0,6.0,Ya,7.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+59,35,31-40 Tahun,2.0,18.0,6.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,0,Negatif,3
+60,35,31-40 Tahun,3.0,17.0,4.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Ya,0.08,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+61,34,31-40 Tahun,3.0,19.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+62,35,31-40 Tahun,3.0,20.0,5.0,Ya,19.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+63,35,31-40 Tahun,1.0,21.0,1.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+64,33,31-40 Tahun,1.0,19.0,2.0,Tidak,0.0,Ya,12.0,> 5 Tahun,Ya,0.25,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+65,38,31-40 Tahun,2.0,15.0,4.0,Tidak,0.0,Ya,16.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+66,37,31-40 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+67,34,31-40 Tahun,3.0,19.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+68,36,31-40 Tahun,4.0,19.0,2.0,Ya,21.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,7.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+69,35,31-40 Tahun,3.0,20.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,10.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+70,35,31-40 Tahun,5.0,23.0,2.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+71,36,31-40 Tahun,4.0,17.0,3.0,Tidak,0.0,Ya,15.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+72,34,31-40 Tahun,,,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+73,34,31-40 Tahun,2.0,21.0,2.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+74,35,31-40 Tahun,2.0,20.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+75,35,31-40 Tahun,2.0,17.0,2.0,Ya,15.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+76,35,31-40 Tahun,2.0,27.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+77,34,31-40 Tahun,5.0,14.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+78,33,31-40 Tahun,3.0,21.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+79,35,31-40 Tahun,3.0,17.0,6.0,Ya,13.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+80,35,31-40 Tahun,2.0,19.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+81,33,31-40 Tahun,1.0,27.0,3.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+82,31,31-40 Tahun,3.0,15.0,3.0,Ya,16.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,11.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+83,32,31-40 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+84,32,31-40 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+85,36,31-40 Tahun,2.0,15.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+86,34,31-40 Tahun,1.0,20.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+87,36,31-40 Tahun,2.0,20.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+88,35,31-40 Tahun,5.0,18.0,2.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+89,32,31-40 Tahun,3.0,16.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+90,33,31-40 Tahun,1.0,32.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+91,36,31-40 Tahun,1.0,13.0,6.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+92,35,31-40 Tahun,3.0,16.0,5.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Ya,11.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+93,33,31-40 Tahun,4.0,16.0,3.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+94,33,31-40 Tahun,1.0,29.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+95,33,31-40 Tahun,3.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+96,31,31-40 Tahun,4.0,16.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+97,35,31-40 Tahun,5.0,11.0,,Ya,15.0,Ya,14.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,1,Positif,4
+98,35,31-40 Tahun,1.0,18.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+99,31,31-40 Tahun,1.0,20.0,5.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+100,33,31-40 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+101,34,31-40 Tahun,3.0,15.0,7.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+102,30,21-30 Tahun,5.0,16.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,7.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+103,31,31-40 Tahun,3.0,18.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+104,38,31-40 Tahun,3.0,18.0,4.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+105,33,31-40 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+106,34,31-40 Tahun,4.0,18.0,4.0,Ya,8.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+107,30,21-30 Tahun,4.0,16.0,2.0,Tidak,0.0,Ya,13.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+108,33,31-40 Tahun,5.0,19.0,1.0,Ya,4.0,Ya,2.28,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+109,32,31-40 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+110,32,31-40 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+111,32,31-40 Tahun,3.0,17.0,1.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+112,32,31-40 Tahun,7.0,12.0,2.0,Ya,19.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+113,30,21-30 Tahun,3.0,19.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+114,23,21-30 Tahun,5.0,23.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+115,34,31-40 Tahun,3.0,15.0,4.0,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+116,34,31-40 Tahun,3.0,13.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,15.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+117,31,31-40 Tahun,3.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+118,30,21-30 Tahun,3.0,16.0,3.0,Tidak Diketahui,,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+119,30,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,11.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+120,28,21-30 Tahun,3.0,15.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+121,33,31-40 Tahun,1.0,16.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+122,30,21-30 Tahun,5.0,15.0,3.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+123,31,31-40 Tahun,3.0,14.0,4.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+124,29,21-30 Tahun,5.0,20.0,,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak Diketahui,,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+125,30,21-30 Tahun,3.0,17.0,4.0,Tidak,0.0,Ya,12.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+126,31,31-40 Tahun,3.0,16.0,4.0,Ya,10.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+127,31,31-40 Tahun,2.0,19.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+128,29,21-30 Tahun,2.0,14.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,6.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+129,29,21-30 Tahun,1.0,29.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+130,30,21-30 Tahun,2.0,14.0,6.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+131,28,21-30 Tahun,2.0,18.0,6.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+132,30,21-30 Tahun,,13.0,3.0,Ya,22.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+133,30,21-30 Tahun,2.0,22.0,2.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+134,33,31-40 Tahun,4.0,18.0,2.0,Ya,14.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+135,30,21-30 Tahun,3.0,14.0,3.0,Tidak,0.0,Ya,12.0,> 5 Tahun,Ya,2.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+136,27,21-30 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+137,31,31-40 Tahun,2.0,18.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+138,29,21-30 Tahun,4.0,18.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+139,29,21-30 Tahun,1.0,28.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+140,30,21-30 Tahun,2.0,14.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Ya,12.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+141,30,21-30 Tahun,1.0,21.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+142,20,<=20 Tahun,3.0,18.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+143,31,31-40 Tahun,3.0,12.0,3.0,Ya,16.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+144,28,21-30 Tahun,1.0,19.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+145,30,21-30 Tahun,2.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+146,31,31-40 Tahun,3.0,15.0,6.0,Ya,0.5,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+147,30,21-30 Tahun,4.0,15.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Ya,9.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+148,29,21-30 Tahun,4.0,10.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+149,33,31-40 Tahun,3.0,18.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+150,31,31-40 Tahun,3.0,15.0,5.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+151,28,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+152,30,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+153,26,21-30 Tahun,3.0,19.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,0,Negatif,3
+154,26,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Ya,0.08,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+155,27,21-30 Tahun,2.0,15.0,3.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+156,28,21-30 Tahun,4.0,16.0,2.0,Ya,11.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+157,27,21-30 Tahun,1.0,16.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+158,29,21-30 Tahun,,17.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+159,32,31-40 Tahun,2.0,21.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+160,27,21-30 Tahun,2.0,19.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+161,28,21-30 Tahun,2.0,15.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Ya,1.5,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+162,28,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+163,28,21-30 Tahun,1.0,23.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+164,28,21-30 Tahun,5.0,14.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+165,29,21-30 Tahun,,19.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+166,30,21-30 Tahun,3.0,19.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Ya,5.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+167,29,21-30 Tahun,1.0,20.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+168,27,21-30 Tahun,2.0,18.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+169,29,21-30 Tahun,4.0,16.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+170,18,<=20 Tahun,3.0,18.0,4.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+171,26,21-30 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+172,26,21-30 Tahun,2.0,17.0,2.0,Ya,1.27,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+173,29,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+174,29,21-30 Tahun,3.0,15.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+175,28,21-30 Tahun,3.0,15.0,5.0,Ya,12.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+176,26,21-30 Tahun,1.0,19.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+177,27,21-30 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+178,27,21-30 Tahun,3.0,20.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+179,27,21-30 Tahun,4.0,16.0,4.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+180,30,21-30 Tahun,1.0,16.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+181,26,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,8.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+182,27,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+183,25,21-30 Tahun,3.0,,4.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+184,28,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+185,26,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+186,28,21-30 Tahun,2.0,17.0,,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+187,25,21-30 Tahun,15.0,16.0,2.0,Tidak Diketahui,,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+188,28,21-30 Tahun,3.0,16.0,3.0,Ya,12.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+189,27,21-30 Tahun,5.0,19.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+190,25,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+191,28,21-30 Tahun,8.0,18.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+192,29,21-30 Tahun,3.0,14.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Ya,0.91,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+193,27,21-30 Tahun,2.0,17.0,4.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+194,26,21-30 Tahun,10.0,16.0,1.0,Ya,9.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+195,25,21-30 Tahun,4.0,17.0,3.0,Tidak,0.0,Ya,1.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+196,26,21-30 Tahun,2.0,20.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+197,28,21-30 Tahun,3.0,18.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+198,26,21-30 Tahun,5.0,18.0,,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+199,27,21-30 Tahun,1.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+200,27,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+201,26,21-30 Tahun,7.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+202,26,21-30 Tahun,4.0,17.0,4.0,Ya,2.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+203,27,21-30 Tahun,2.0,13.0,2.0,Ya,7.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+204,28,21-30 Tahun,2.0,19.0,2.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Ya,3.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+205,21,21-30 Tahun,1.0,20.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+206,25,21-30 Tahun,3.0,17.0,2.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,1,Positif,4
+207,28,21-30 Tahun,2.0,20.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+208,26,21-30 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+209,27,21-30 Tahun,4.0,16.0,1.0,Tidak,0.0,Ya,0.67,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+210,25,21-30 Tahun,3.0,15.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+211,25,21-30 Tahun,5.0,15.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+212,27,21-30 Tahun,1.0,26.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+213,26,21-30 Tahun,3.0,15.0,3.0,Ya,5.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+214,28,21-30 Tahun,3.0,15.0,6.0,Ya,14.0,Ya,7.0,> 5 Tahun,Ya,4.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+215,30,21-30 Tahun,1.0,17.0,3.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+216,25,21-30 Tahun,1.0,24.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+217,29,21-30 Tahun,3.0,17.0,3.0,Ya,10.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+218,26,21-30 Tahun,1.0,16.0,2.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+219,28,21-30 Tahun,3.0,17.0,4.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+220,23,21-30 Tahun,4.0,18.0,1.0,Ya,4.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+221,25,21-30 Tahun,,18.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+222,25,21-30 Tahun,,,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+223,30,21-30 Tahun,1.0,19.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+224,23,21-30 Tahun,1.0,13.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+225,24,21-30 Tahun,2.0,18.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+226,28,21-30 Tahun,6.0,15.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+227,26,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+228,25,21-30 Tahun,4.0,15.0,3.0,Ya,7.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+229,31,31-40 Tahun,2.0,17.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+230,27,21-30 Tahun,3.0,15.0,4.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+231,23,21-30 Tahun,2.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+232,26,21-30 Tahun,3.0,15.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,6.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+233,23,21-30 Tahun,3.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+234,24,21-30 Tahun,2.0,16.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+235,25,21-30 Tahun,,18.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+236,25,21-30 Tahun,2.0,17.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+237,24,21-30 Tahun,2.0,15.0,3.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+238,24,21-30 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+239,29,21-30 Tahun,4.0,16.0,5.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+240,28,21-30 Tahun,3.0,15.0,2.0,Ya,8.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+241,24,21-30 Tahun,1.0,16.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+242,24,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+243,30,21-30 Tahun,1.0,23.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+244,25,21-30 Tahun,6.0,18.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+245,25,21-30 Tahun,3.0,18.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+246,22,21-30 Tahun,1.0,20.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+247,28,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+248,23,21-30 Tahun,1.0,19.0,2.0,Tidak,0.0,Ya,0.67,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+249,25,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+250,22,21-30 Tahun,3.0,13.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+251,25,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+252,23,21-30 Tahun,1.0,17.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+253,24,21-30 Tahun,2.0,16.0,1.0,Ya,6.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+254,23,21-30 Tahun,1.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+255,25,21-30 Tahun,3.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+256,25,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+257,24,21-30 Tahun,4.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+258,22,21-30 Tahun,3.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+259,21,21-30 Tahun,5.0,16.0,1.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+260,23,21-30 Tahun,8.0,15.0,1.0,Ya,10.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+261,28,21-30 Tahun,2.0,15.0,4.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+262,21,21-30 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+263,23,21-30 Tahun,2.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,7.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+264,23,21-30 Tahun,2.0,14.0,7.0,Ya,1.27,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+265,22,21-30 Tahun,2.0,15.0,2.0,Ya,5.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+266,21,21-30 Tahun,,16.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+267,21,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+268,22,21-30 Tahun,2.0,17.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+269,23,21-30 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+270,26,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+271,21,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+272,24,21-30 Tahun,3.0,17.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+273,23,21-30 Tahun,,17.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+274,24,21-30 Tahun,3.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,4.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+275,24,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+276,21,21-30 Tahun,3.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+277,21,21-30 Tahun,4.0,17.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+278,20,<=20 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+279,22,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+280,22,21-30 Tahun,2.0,17.0,1.0,Tidak Diketahui,,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+281,23,21-30 Tahun,2.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+282,21,21-30 Tahun,4.0,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+283,21,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+284,25,21-30 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+285,22,21-30 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+286,26,21-30 Tahun,2.0,21.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+287,21,21-30 Tahun,4.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+288,22,21-30 Tahun,3.0,16.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+289,23,21-30 Tahun,2.0,15.0,2.0,Ya,1.27,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+290,26,21-30 Tahun,2.0,17.0,2.0,Ya,3.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+291,21,21-30 Tahun,1.0,13.0,2.0,Ya,15.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+292,23,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+293,22,21-30 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+294,21,21-30 Tahun,1.0,20.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+295,23,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+296,23,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+297,24,21-30 Tahun,3.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+298,21,21-30 Tahun,1.0,18.0,2.0,Tidak Diketahui,,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+299,24,21-30 Tahun,1.0,16.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+300,23,21-30 Tahun,3.0,18.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+301,23,21-30 Tahun,2.0,15.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+302,20,<=20 Tahun,,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+303,23,21-30 Tahun,4.0,16.0,3.0,Ya,1.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+304,25,21-30 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+305,23,21-30 Tahun,,19.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+306,20,<=20 Tahun,5.0,17.0,1.0,Ya,0.5,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+307,26,21-30 Tahun,3.0,18.0,1.0,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+308,23,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+309,25,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+310,23,21-30 Tahun,4.0,16.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+311,23,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+312,24,21-30 Tahun,4.0,18.0,4.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+313,23,21-30 Tahun,2.0,27.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+314,24,21-30 Tahun,5.0,15.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+315,21,21-30 Tahun,1.0,17.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+316,20,<=20 Tahun,3.0,16.0,2.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+317,24,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+318,20,<=20 Tahun,1.0,20.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+319,23,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+320,23,21-30 Tahun,1.0,19.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+321,22,21-30 Tahun,3.0,15.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,1,Positif,4
+322,22,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+323,20,<=20 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+324,22,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+325,33,31-40 Tahun,,16.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+326,20,<=20 Tahun,1.0,19.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+327,21,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+328,20,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+329,20,<=20 Tahun,4.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+330,23,21-30 Tahun,1.0,18.0,5.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+331,21,21-30 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+332,27,21-30 Tahun,1.0,15.0,4.0,Tidak,0.0,Ya,2.28,1 - 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+333,31,31-40 Tahun,1.0,17.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+334,22,21-30 Tahun,3.0,17.0,4.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+335,21,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+336,29,21-30 Tahun,2.0,18.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,1,Positif,1,Positif,1,Positif,3
+337,22,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+338,48,41-50 Tahun,2.0,16.0,7.0,Ya,32.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+339,20,<=20 Tahun,5.0,14.0,3.0,Ya,4.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+340,20,<=20 Tahun,2.0,18.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+341,19,<=20 Tahun,3.0,18.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+342,19,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+343,21,21-30 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+344,20,<=20 Tahun,1.0,15.0,1.0,Ya,2.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+345,18,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+346,22,21-30 Tahun,4.0,16.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+347,19,<=20 Tahun,4.0,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+348,19,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+349,19,<=20 Tahun,1.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+350,21,21-30 Tahun,3.0,16.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+351,20,<=20 Tahun,1.0,18.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+352,19,<=20 Tahun,4.0,15.0,2.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+353,19,<=20 Tahun,4.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+354,21,21-30 Tahun,2.0,13.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+355,45,41-50 Tahun,2.0,18.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,0,Negatif,2
+356,19,<=20 Tahun,3.0,13.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+357,18,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+358,22,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+359,21,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+360,37,31-40 Tahun,2.0,21.0,4.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+361,24,21-30 Tahun,1.0,20.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+362,20,<=20 Tahun,4.0,17.0,1.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+363,20,<=20 Tahun,1.0,15.0,2.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+364,18,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+365,19,<=20 Tahun,3.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+366,20,<=20 Tahun,2.0,16.0,,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+367,19,<=20 Tahun,3.0,15.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+368,19,<=20 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+369,20,<=20 Tahun,,16.0,1.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+370,18,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+371,21,21-30 Tahun,4.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+372,24,21-30 Tahun,4.0,17.0,1.0,Ya,9.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+373,21,21-30 Tahun,5.0,13.0,3.0,Ya,1.27,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+374,23,21-30 Tahun,2.0,19.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+375,21,21-30 Tahun,5.0,14.0,2.0,Ya,2.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+376,22,21-30 Tahun,1.0,16.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+377,41,41-50 Tahun,3.0,19.0,2.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Ya,5.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+378,20,<=20 Tahun,2.0,14.0,4.0,Ya,3.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+379,18,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+380,21,21-30 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+381,18,<=20 Tahun,3.0,15.0,1.0,Ya,2.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+382,19,<=20 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+383,25,21-30 Tahun,5.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+384,19,<=20 Tahun,2.0,15.0,3.0,Tidak,0.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+385,18,<=20 Tahun,1.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+386,21,21-30 Tahun,3.0,14.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+387,18,<=20 Tahun,2.0,15.0,3.0,Ya,7.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+388,22,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+389,20,<=20 Tahun,3.0,14.0,3.0,Ya,4.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+390,17,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+391,20,<=20 Tahun,2.0,17.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+392,17,<=20 Tahun,,15.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+393,19,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+394,19,<=20 Tahun,3.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+395,20,<=20 Tahun,2.0,18.0,1.0,Ya,13.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+396,18,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+397,18,<=20 Tahun,3.0,14.0,1.0,Ya,3.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+398,19,<=20 Tahun,2.0,16.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+399,18,<=20 Tahun,,16.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+400,21,21-30 Tahun,1.0,15.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+401,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+402,21,21-30 Tahun,1.0,16.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+403,18,<=20 Tahun,3.0,15.0,1.0,Tidak,0.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+404,17,<=20 Tahun,3.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+405,18,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+406,17,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+407,17,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+408,17,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Ya,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+409,17,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+410,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+411,20,<=20 Tahun,2.0,11.0,3.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+412,17,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,0,Negatif,3
+413,18,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+414,35,31-40 Tahun,3.0,21.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+415,20,<=20 Tahun,3.0,15.0,1.0,Ya,1.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+416,18,<=20 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+417,18,<=20 Tahun,1.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+418,19,<=20 Tahun,,17.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+419,17,<=20 Tahun,1.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+420,19,<=20 Tahun,4.0,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+421,18,<=20 Tahun,2.0,17.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+422,26,21-30 Tahun,3.0,15.0,,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+423,18,<=20 Tahun,2.0,15.0,2.0,Ya,0.5,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,0,Negatif,0,Negatif,0,Negatif,1
+424,17,<=20 Tahun,2.0,13.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+425,20,<=20 Tahun,2.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+426,16,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+427,18,<=20 Tahun,7.0,16.0,1.0,Ya,5.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+428,20,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+429,16,<=20 Tahun,1.0,15.0,1.0,Ya,1.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+430,18,<=20 Tahun,1.0,15.0,2.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+431,19,<=20 Tahun,4.0,15.0,1.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+432,18,<=20 Tahun,1.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+433,31,31-40 Tahun,3.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,7.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+434,16,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+435,20,<=20 Tahun,3.0,17.0,2.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,1,Positif,2
+436,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+437,16,<=20 Tahun,3.0,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+438,16,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+439,20,<=20 Tahun,3.0,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+440,18,<=20 Tahun,5.0,16.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+441,15,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+442,15,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+443,16,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+444,15,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+445,18,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+446,16,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+447,18,<=20 Tahun,3.0,17.0,1.0,Ya,6.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+448,17,<=20 Tahun,3.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+449,17,<=20 Tahun,3.0,16.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+450,18,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+451,16,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+452,16,<=20 Tahun,1.0,16.0,1.0,Tidak Diketahui,,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+453,17,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+454,15,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+455,15,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+456,18,<=20 Tahun,1.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+457,16,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+458,15,<=20 Tahun,3.0,14.0,1.0,Ya,1.27,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+459,16,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+460,14,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+461,14,<=20 Tahun,,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+462,15,<=20 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+463,17,<=20 Tahun,5.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+464,14,<=20 Tahun,1.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+465,16,<=20 Tahun,1.0,14.0,2.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+466,17,<=20 Tahun,1.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+467,15,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+468,16,<=20 Tahun,28.0,10.0,1.0,Ya,5.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+469,15,<=20 Tahun,2.0,13.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+470,15,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+471,39,31-40 Tahun,5.0,18.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+472,18,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+473,35,31-40 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+474,41,41-50 Tahun,3.0,20.0,4.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+475,33,31-40 Tahun,3.0,17.0,6.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+476,19,<=20 Tahun,4.0,15.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+477,38,31-40 Tahun,2.0,22.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+478,38,31-40 Tahun,2.0,19.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+479,29,21-30 Tahun,4.0,16.0,1.0,Ya,9.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+480,28,21-30 Tahun,1.0,24.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+481,30,21-30 Tahun,4.0,13.0,8.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+482,31,31-40 Tahun,,18.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+483,39,31-40 Tahun,1.0,18.0,4.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+484,20,<=20 Tahun,3.0,16.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+485,25,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+486,23,21-30 Tahun,1.0,17.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+487,28,21-30 Tahun,2.0,20.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+488,28,21-30 Tahun,1.0,26.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+489,24,21-30 Tahun,1.0,18.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+490,19,<=20 Tahun,4.0,14.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+491,25,21-30 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+492,19,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+493,34,31-40 Tahun,1.0,26.0,3.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+494,18,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+495,20,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+496,25,21-30 Tahun,,16.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+497,27,21-30 Tahun,1.0,18.0,3.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+498,24,21-30 Tahun,3.0,15.0,3.0,Ya,8.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+499,34,31-40 Tahun,2.0,21.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+500,32,31-40 Tahun,2.0,17.0,5.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+501,39,31-40 Tahun,4.0,29.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+502,32,31-40 Tahun,1.0,22.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+503,24,21-30 Tahun,5.0,15.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+504,37,31-40 Tahun,3.0,16.0,5.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Ya,0.33,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+505,26,21-30 Tahun,2.0,20.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+506,23,21-30 Tahun,2.0,17.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+507,36,31-40 Tahun,1.0,22.0,4.0,Ya,16.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+508,18,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+509,31,31-40 Tahun,2.0,20.0,2.0,Ya,9.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+510,25,21-30 Tahun,2.0,20.0,1.0,Tidak,0.0,Ya,2.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+511,15,<=20 Tahun,3.0,14.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+512,16,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+513,34,31-40 Tahun,3.0,17.0,1.0,Ya,9.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+514,18,<=20 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+515,27,21-30 Tahun,5.0,21.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+516,31,31-40 Tahun,4.0,15.0,4.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+517,20,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+518,29,21-30 Tahun,1.0,19.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+519,24,21-30 Tahun,3.0,18.0,2.0,Ya,1.27,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+520,19,<=20 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+521,17,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+522,42,41-50 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+523,16,<=20 Tahun,2.0,15.0,1.0,Ya,1.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+524,32,31-40 Tahun,4.0,17.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+525,33,31-40 Tahun,1.0,17.0,3.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+526,17,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+527,27,21-30 Tahun,3.0,20.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+528,22,21-30 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+529,30,21-30 Tahun,1.0,15.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+530,33,31-40 Tahun,4.0,18.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+531,21,21-30 Tahun,4.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+532,19,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+533,24,21-30 Tahun,3.0,19.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+534,26,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+535,18,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+536,22,21-30 Tahun,3.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+537,16,<=20 Tahun,1.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+538,24,21-30 Tahun,4.0,14.0,2.0,Ya,2.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+539,24,21-30 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+540,18,<=20 Tahun,1.0,16.0,1.0,Ya,2.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+541,20,<=20 Tahun,3.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+542,27,21-30 Tahun,4.0,17.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+543,19,<=20 Tahun,3.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+544,16,<=20 Tahun,3.0,14.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+545,17,<=20 Tahun,2.0,12.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+546,29,21-30 Tahun,3.0,17.0,,Tidak,0.0,Ya,4.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+547,21,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+548,25,21-30 Tahun,3.0,15.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+549,17,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+550,34,31-40 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Ya,6.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+551,20,<=20 Tahun,3.0,17.0,1.0,Ya,1.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+552,33,31-40 Tahun,3.0,17.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+553,18,<=20 Tahun,3.0,16.0,1.0,Tidak Diketahui,,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+554,33,31-40 Tahun,3.0,15.0,4.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+555,15,<=20 Tahun,4.0,12.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+556,26,21-30 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+557,40,31-40 Tahun,2.0,21.0,4.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+558,27,21-30 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+559,22,21-30 Tahun,1.0,22.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+560,20,<=20 Tahun,1.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+561,38,31-40 Tahun,1.0,24.0,3.0,Tidak,0.0,Ya,6.5,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+562,21,21-30 Tahun,1.0,15.0,2.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+563,23,21-30 Tahun,1.0,15.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+564,36,31-40 Tahun,1.0,28.0,1.0,Ya,16.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+565,26,21-30 Tahun,2.0,19.0,1.0,Tidak Diketahui,,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+566,24,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+567,27,21-30 Tahun,2.0,15.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+568,25,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+569,24,21-30 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+570,44,41-50 Tahun,2.0,25.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+571,30,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+572,22,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+573,25,21-30 Tahun,2.0,14.0,3.0,Ya,5.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+574,29,21-30 Tahun,2.0,17.0,2.0,Ya,13.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+575,23,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+576,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+577,27,21-30 Tahun,3.0,14.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+578,20,<=20 Tahun,4.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+579,19,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,1,Positif,1,Positif,1,Positif,1,Positif,4
+580,36,31-40 Tahun,6.0,15.0,4.0,Ya,16.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+581,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+582,17,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+583,20,<=20 Tahun,4.0,15.0,2.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+584,23,21-30 Tahun,3.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+585,30,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+586,33,31-40 Tahun,3.0,28.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+587,19,<=20 Tahun,4.0,14.0,1.0,Ya,7.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+588,35,31-40 Tahun,3.0,14.0,6.0,Ya,15.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+589,45,41-50 Tahun,5.0,15.0,7.0,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+590,41,41-50 Tahun,3.0,18.0,4.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+591,17,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+592,21,21-30 Tahun,5.0,15.0,1.0,Tidak,0.0,Ya,0.17,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+593,23,21-30 Tahun,4.0,15.0,2.0,Ya,6.0,Ya,0.08,1 - 5 Tahun,Ya,4.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+594,15,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+595,20,<=20 Tahun,3.0,18.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+596,22,21-30 Tahun,1.0,14.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+597,18,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+598,19,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+599,17,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+600,20,<=20 Tahun,2.0,16.0,1.0,Ya,5.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+601,28,21-30 Tahun,3.0,21.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+602,28,21-30 Tahun,3.0,18.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+603,34,31-40 Tahun,3.0,16.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+604,26,21-30 Tahun,4.0,16.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+605,23,21-30 Tahun,3.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+606,20,<=20 Tahun,2.0,18.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+607,29,21-30 Tahun,5.0,17.0,5.0,Tidak,0.0,Ya,0.58,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+608,30,21-30 Tahun,2.0,29.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+609,19,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+610,26,21-30 Tahun,2.0,16.0,3.0,Ya,11.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+611,21,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,3.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,1,Positif,1,Positif,0,Negatif,1,Positif,3
+612,23,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+613,21,21-30 Tahun,2.0,15.0,1.0,Ya,1.27,Ya,0.33,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+614,23,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,1.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+615,24,21-30 Tahun,1.0,23.0,1.0,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+616,35,31-40 Tahun,6.0,12.0,6.0,Tidak,0.0,Ya,20.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+617,25,21-30 Tahun,2.0,16.0,2.0,Ya,8.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+618,19,<=20 Tahun,,17.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+619,19,<=20 Tahun,2.0,15.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+620,23,21-30 Tahun,3.0,18.0,4.0,Ya,8.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+621,24,21-30 Tahun,3.0,18.0,2.0,Ya,5.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+622,31,31-40 Tahun,1.0,15.0,5.0,Tidak,0.0,Ya,1.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+623,36,31-40 Tahun,1.0,18.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+624,22,21-30 Tahun,1.0,17.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+625,19,<=20 Tahun,1.0,14.0,2.0,Tidak,0.0,Ya,1.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+626,18,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+627,32,31-40 Tahun,3.0,18.0,3.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+628,23,21-30 Tahun,1.0,15.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+629,41,41-50 Tahun,2.0,15.0,6.0,Tidak,0.0,Ya,20.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+630,24,21-30 Tahun,1.0,17.0,3.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+631,26,21-30 Tahun,2.0,18.0,4.0,Tidak,0.0,Ya,3.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+632,20,<=20 Tahun,3.0,15.0,2.0,Ya,3.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+633,21,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+634,22,21-30 Tahun,2.0,16.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+635,27,21-30 Tahun,6.0,19.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+636,36,31-40 Tahun,2.0,16.0,5.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+637,37,31-40 Tahun,3.0,20.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+638,28,21-30 Tahun,2.0,18.0,6.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+639,21,21-30 Tahun,1.0,20.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+640,17,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+641,32,31-40 Tahun,4.0,18.0,3.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+642,39,31-40 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+643,28,21-30 Tahun,6.0,17.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+644,15,<=20 Tahun,4.0,14.0,1.0,Ya,1.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+645,23,21-30 Tahun,1.0,17.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,0,Negatif,2
+646,27,21-30 Tahun,4.0,16.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+647,16,<=20 Tahun,1.0,15.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,0,Negatif,2
+648,22,21-30 Tahun,,15.0,3.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+649,18,<=20 Tahun,2.0,16.0,1.0,Tidak Diketahui,,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+650,32,31-40 Tahun,2.0,17.0,2.0,Ya,9.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+651,26,21-30 Tahun,2.0,17.0,,Ya,10.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+652,41,41-50 Tahun,3.0,20.0,,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+653,59,>50 Tahun,2.0,13.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,0.41,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+654,21,21-30 Tahun,1.0,17.0,,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+655,45,41-50 Tahun,2.0,17.0,,Tidak,0.0,Ya,6.0,> 5 Tahun,Ya,5.0,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+656,21,21-30 Tahun,3.0,17.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+657,23,21-30 Tahun,1.0,19.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+658,22,21-30 Tahun,2.0,16.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+659,18,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+660,27,21-30 Tahun,3.0,16.0,3.0,Tidak,0.0,Ya,0.41,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+661,16,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+662,23,21-30 Tahun,5.0,16.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+663,28,21-30 Tahun,3.0,16.0,5.0,Ya,22.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+664,23,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+665,38,31-40 Tahun,4.0,18.0,4.0,Tidak,0.0,Ya,16.0,> 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,1,Positif,4
+666,21,21-30 Tahun,1.0,14.0,1.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+667,17,<=20 Tahun,4.0,15.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+668,79,>50 Tahun,2.0,16.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+669,84,>50 Tahun,3.0,20.0,11.0,Ya,24.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+670,38,31-40 Tahun,3.0,22.0,2.0,Tidak Diketahui,,Ya,3.0,1 - 5 Tahun,Ya,6.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+671,47,41-50 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,20.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+672,52,>50 Tahun,2.0,19.0,5.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,11.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+673,13,<=20 Tahun,1.0,13.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+674,48,41-50 Tahun,4.0,16.0,4.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+675,42,41-50 Tahun,3.0,18.0,4.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+676,45,41-50 Tahun,1.0,19.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+677,70,>50 Tahun,4.0,27.0,3.0,Ya,3.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+678,46,41-50 Tahun,1.0,13.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+679,32,31-40 Tahun,1.0,19.0,1.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+680,50,41-50 Tahun,2.0,17.0,7.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+681,49,41-50 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+682,42,41-50 Tahun,2.0,29.0,0.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+683,70,>50 Tahun,1.0,16.0,10.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+684,39,31-40 Tahun,2.0,18.0,3.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Ya,1.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+685,46,41-50 Tahun,1.0,15.0,6.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+686,49,41-50 Tahun,2.0,15.0,6.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+687,35,31-40 Tahun,5.0,19.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+688,33,31-40 Tahun,3.0,16.0,4.0,Ya,14.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+689,28,21-30 Tahun,5.0,15.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+690,24,21-30 Tahun,1.0,21.0,,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+691,15,<=20 Tahun,1.0,14.0,,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+692,26,21-30 Tahun,2.0,17.0,,Ya,9.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+693,18,<=20 Tahun,1.0,15.0,,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+694,18,<=20 Tahun,2.0,17.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+695,28,21-30 Tahun,2.0,15.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+696,29,21-30 Tahun,4.0,18.0,,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+697,19,<=20 Tahun,2.0,16.0,,Ya,1.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+698,18,<=20 Tahun,2.0,15.0,,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+699,27,21-30 Tahun,4.0,16.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+700,18,<=20 Tahun,5.0,14.0,,Ya,1.27,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+701,28,21-30 Tahun,1.0,17.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+702,29,21-30 Tahun,2.0,17.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+703,26,21-30 Tahun,4.0,13.0,,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+704,17,<=20 Tahun,1.0,14.0,,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+705,41,41-50 Tahun,3.0,16.0,,Ya,5.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+706,44,41-50 Tahun,3.0,23.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+707,18,<=20 Tahun,1.0,17.0,,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+708,21,21-30 Tahun,2.0,18.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+709,22,21-30 Tahun,1.0,21.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+710,25,21-30 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+711,27,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+712,19,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+713,23,21-30 Tahun,3.0,17.0,1.0,Ya,1.27,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+714,16,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+715,29,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+716,15,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+717,19,<=20 Tahun,3.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+718,37,31-40 Tahun,2.0,15.0,4.0,Tidak,0.0,Ya,12.0,> 5 Tahun,Ya,0.16,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+719,21,21-30 Tahun,5.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+720,40,31-40 Tahun,2.0,17.0,3.0,Tidak,0.0,Ya,19.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+721,26,21-30 Tahun,2.0,19.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+722,34,31-40 Tahun,1.0,15.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+723,23,21-30 Tahun,5.0,15.0,1.0,Ya,8.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+724,19,<=20 Tahun,1.0,17.0,1.0,Ya,7.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+725,30,21-30 Tahun,1.0,22.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+726,21,21-30 Tahun,1.0,17.0,1.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+727,29,21-30 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,10.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+728,31,31-40 Tahun,2.0,19.0,2.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+729,32,31-40 Tahun,3.0,21.0,2.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+730,23,21-30 Tahun,5.0,20.0,1.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+731,40,31-40 Tahun,3.0,17.0,2.0,Tidak,0.0,Ya,20.0,> 5 Tahun,Ya,4.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+732,23,21-30 Tahun,1.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+733,26,21-30 Tahun,2.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+734,31,31-40 Tahun,2.0,18.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+735,30,21-30 Tahun,2.0,18.0,3.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Ya,0.5,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+736,15,<=20 Tahun,1.0,13.0,1.0,Ya,1.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+737,36,31-40 Tahun,3.0,18.0,4.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+738,20,<=20 Tahun,2.0,16.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+739,27,21-30 Tahun,6.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+740,28,21-30 Tahun,2.0,19.0,2.0,Ya,1.27,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+741,40,31-40 Tahun,1.0,20.0,7.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+742,19,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+743,19,<=20 Tahun,7.0,14.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+744,29,21-30 Tahun,5.0,17.0,6.0,Ya,1.27,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+745,17,<=20 Tahun,4.0,14.0,,Ya,4.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+746,16,<=20 Tahun,1.0,15.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+747,24,21-30 Tahun,2.0,13.0,5.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+748,21,21-30 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+749,25,21-30 Tahun,4.0,15.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+750,29,21-30 Tahun,5.0,20.0,1.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+751,18,<=20 Tahun,3.0,13.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,0,Negatif,2
+752,41,41-50 Tahun,1.0,17.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+753,34,31-40 Tahun,,15.0,5.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+754,20,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Ya,14.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,0,Negatif,1,Positif,3
+755,28,21-30 Tahun,4.0,18.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,1,Positif,2
+756,30,21-30 Tahun,2.0,18.0,1.0,Ya,11.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+757,25,21-30 Tahun,4.0,16.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,1,Positif,0,Negatif,0,Negatif,1
+758,24,21-30 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+759,30,21-30 Tahun,4.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+760,18,<=20 Tahun,3.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+761,17,<=20 Tahun,1.0,15.0,2.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+762,31,31-40 Tahun,,17.0,5.0,Ya,1.27,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+763,19,<=20 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+764,41,41-50 Tahun,3.0,18.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Ya,4.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+765,23,21-30 Tahun,1.0,15.0,3.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Ya,7.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+766,25,21-30 Tahun,5.0,15.0,4.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+767,21,21-30 Tahun,1.0,14.0,2.0,Tidak,0.0,Ya,4.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+768,15,<=20 Tahun,2.0,13.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+769,26,21-30 Tahun,2.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+770,26,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Ya,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+771,24,21-30 Tahun,3.0,15.0,4.0,Tidak Diketahui,,Ya,3.0,1 - 5 Tahun,Ya,2.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+772,34,31-40 Tahun,2.0,16.0,3.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+773,18,<=20 Tahun,7.0,14.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+774,16,<=20 Tahun,1.0,13.0,2.0,Tidak Diketahui,,Tidak Diketahui,,Tidak Diketahui,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+775,43,41-50 Tahun,4.0,16.0,3.0,Ya,28.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,2.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+776,27,21-30 Tahun,2.0,14.0,3.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+777,17,<=20 Tahun,1.0,16.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+778,37,31-40 Tahun,4.0,26.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+779,19,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+780,34,31-40 Tahun,1.0,15.0,4.0,Tidak,0.0,Ya,9.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+781,18,<=20 Tahun,5.0,14.0,1.0,Ya,3.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+782,33,31-40 Tahun,3.0,18.0,2.0,Tidak Diketahui,,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,1,Positif,1,Positif,1,Positif,1,Positif,4
+783,29,21-30 Tahun,3.0,15.0,2.0,Ya,10.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+784,18,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+785,25,21-30 Tahun,7.0,14.0,3.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+786,28,21-30 Tahun,1.0,19.0,2.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+787,25,21-30 Tahun,6.0,17.0,2.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Ya,Ya,Ya,Tidak,Tidak,Tidak,0,Negatif,1,Positif,1,Positif,1,Positif,3
+788,22,21-30 Tahun,2.0,14.0,3.0,Tidak,0.0,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+789,38,31-40 Tahun,2.0,19.0,5.0,Tidak,0.0,Ya,30.0,> 5 Tahun,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+790,20,<=20 Tahun,1.0,18.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Ya,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+791,24,21-30 Tahun,2.0,18.0,2.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+792,15,<=20 Tahun,2.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+793,23,21-30 Tahun,3.0,15.0,1.0,Ya,5.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+794,24,21-30 Tahun,2.0,19.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+795,20,<=20 Tahun,2.0,16.0,1.0,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+796,35,31-40 Tahun,3.0,17.0,3.0,Ya,9.0,Ya,17.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+797,31,31-40 Tahun,7.0,16.0,5.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+798,33,31-40 Tahun,3.0,19.0,3.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Ya,3.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,1,Positif,1,Positif,0,Negatif,1,Positif,3
+799,25,21-30 Tahun,4.0,17.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+800,19,<=20 Tahun,3.0,14.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+801,23,21-30 Tahun,2.0,16.0,1.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+802,35,31-40 Tahun,3.0,17.0,3.0,Ya,20.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+803,15,<=20 Tahun,2.0,14.0,1.0,Tidak,0.0,Ya,0.16,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+804,18,<=20 Tahun,3.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+805,29,21-30 Tahun,8.0,17.0,2.0,Ya,14.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+806,34,31-40 Tahun,3.0,15.0,5.0,Ya,0.16,Ya,7.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+807,17,<=20 Tahun,3.0,13.0,1.0,Ya,2.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+808,36,31-40 Tahun,2.0,18.0,,Ya,19.0,Ya,8.0,> 5 Tahun,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+809,29,21-30 Tahun,,14.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+810,29,21-30 Tahun,2.0,13.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Ya,5.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+811,19,<=20 Tahun,1.0,13.0,,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+812,17,<=20 Tahun,1.0,16.0,,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+813,14,<=20 Tahun,5.0,16.0,,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+814,20,<=20 Tahun,1.0,17.0,,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+815,16,<=20 Tahun,1.0,12.0,,Tidak,0.0,Ya,0.42,1 - 5 Tahun,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,1,Positif,1
+816,30,21-30 Tahun,1.0,16.0,,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+817,21,21-30 Tahun,2.0,19.0,,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak Diketahui,,Tidak Diketahui,Tidak Diketahui,Tidak Diketahui,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+818,29,21-30 Tahun,1.0,22.0,,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+819,35,31-40 Tahun,4.0,18.0,,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+820,14,<=20 Tahun,1.0,14.0,,Tidak,0.0,Tidak Diketahui,,Tidak Diketahui,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+821,24,21-30 Tahun,2.0,18.0,,Tidak,0.0,Ya,0.66,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+822,31,31-40 Tahun,3.0,20.0,1.0,Tidak,0.0,Ya,3.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+823,36,31-40 Tahun,3.0,20.0,2.0,Tidak,0.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+824,33,31-40 Tahun,3.0,19.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+825,36,31-40 Tahun,2.0,27.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+826,42,41-50 Tahun,3.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+827,33,31-40 Tahun,4.0,17.0,0.0,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+828,35,31-40 Tahun,3.0,16.0,3.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+829,33,31-40 Tahun,2.0,21.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+830,34,31-40 Tahun,3.0,14.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+831,35,31-40 Tahun,4.0,16.0,4.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+832,40,31-40 Tahun,3.0,23.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Ya,Tidak,Ya,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+833,30,21-30 Tahun,2.0,18.0,0.0,Tidak,0.0,Ya,1.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+834,34,31-40 Tahun,1.0,,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+835,30,21-30 Tahun,3.0,15.0,0.0,Ya,16.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+836,24,21-30 Tahun,1.0,14.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+837,37,31-40 Tahun,3.0,,0.0,Tidak,0.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+838,31,31-40 Tahun,9.0,,1.0,Ya,11.0,Ya,0.25,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+839,35,31-40 Tahun,3.0,18.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+840,31,31-40 Tahun,3.0,19.0,1.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Ya,8.0,Tidak,Tidak,Tidak,Ya,Tidak,Ya,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+841,24,21-30 Tahun,2.0,16.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+842,23,21-30 Tahun,2.0,15.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+843,36,31-40 Tahun,3.0,16.0,3.0,Ya,6.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+844,30,21-30 Tahun,3.0,14.0,3.0,Tidak,0.0,Ya,2.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+845,26,21-30 Tahun,8.0,15.0,1.0,Ya,9.0,Ya,5.0,1 - 5 Tahun,Ya,0.17,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+846,19,<=20 Tahun,2.0,15.0,2.0,Tidak,0.0,Ya,0.75,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+847,35,31-40 Tahun,2.0,17.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+848,30,21-30 Tahun,3.0,22.0,1.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+849,31,31-40 Tahun,3.0,18.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+850,32,31-40 Tahun,3.0,18.0,1.0,Ya,11.0,Ya,6.0,> 5 Tahun,Tidak,0.0,Ya,Tidak,Tidak,Ya,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+851,19,<=20 Tahun,1.0,14.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+852,23,21-30 Tahun,2.0,15.0,2.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+853,43,41-50 Tahun,3.0,17.0,3.0,Tidak,0.0,Ya,5.0,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+854,34,31-40 Tahun,3.0,18.0,0.0,Tidak,0.0,Tidak,0.0,Tidak Pakai (0 Thn),Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+855,32,31-40 Tahun,2.0,19.0,1.0,Tidak,0.0,Ya,8.0,> 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+856,25,21-30 Tahun,2.0,17.0,0.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,1,Positif,0,Negatif,1
+857,33,31-40 Tahun,2.0,24.0,2.0,Tidak,0.0,Ya,0.08,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
+858,29,21-30 Tahun,2.0,20.0,1.0,Tidak,0.0,Ya,0.5,1 - 5 Tahun,Tidak,0.0,Tidak,Tidak,Tidak,Tidak,Tidak,Tidak,0,Negatif,0,Negatif,0,Negatif,0,Negatif,0
