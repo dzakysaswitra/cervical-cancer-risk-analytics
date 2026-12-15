@@ -9,6 +9,8 @@ End-to-end **clinical risk analytics** (2-page **Google Looker Studio** dashboar
 - **Interactive Dashboard (Google Looker Studio):** [**Open 2-Page Clinical Risk Dashboard**](https://lookerstudio.google.com/reporting/c6404e04-f2cd-4185-ba95-4f1be00b59a9/page/AscDG)
 - **Full Audit & Methodology Report:** [`docs/AUDIT_REPORT.md`](./docs/AUDIT_REPORT.md)
 
+![Zero-Leakage Biopsy Classification Pipeline](./assets/cervical_pipeline.svg)
+
 ---
 
 ## Clinical Problem & Severe Class Imbalance
